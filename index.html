@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Novastack Technology builds modern websites, apps, logos, and CRM solutions with premium design and performance."
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <title>Novastack Technology</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <span>Novastack</span>
+    </div>
+
+    <canvas id="particle-canvas"></canvas>
+    <div class="cursor-glow"></div>
+
+    <header class="header">
+      <nav class="nav container">
+        <a class="logo" href="#home">
+          <span class="logo-mark">N</span>
+          <span>Novastack</span>
+        </a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <div class="dropdown">
+            <a class="dropdown-toggle" href="#services">Services</a>
+            <div class="dropdown-menu">
+              <a href="#services">Website Development</a>
+              <a href="#services">App Development</a>
+              <a href="#services">UI/UX Design</a>
+              <a href="#services">Logo Design</a>
+              <a href="#services">CRM Development</a>
+              <a href="#services">Website Maintenance</a>
+            </div>
+          </div>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#process">Process</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#blog">Blog</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle theme">
+            <span class="theme-icon">☀</span>
+          </button>
+          <a class="btn btn-primary nav-btn" href="#contact">Get Quote</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content container reveal">
+          <div>
+            <span class="eyebrow">Digital Transformation Studio</span>
+            <h1>Building Powerful Websites, Apps & CRM Solutions</h1>
+            <p>
+              Transform your business with modern digital experiences that blend
+              strategy, design, and performance.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Get Started</a>
+              <a class="btn btn-secondary" href="#portfolio">View Portfolio</a>
+            </div>
+            <div class="logo-strip">
+              <span>Shopify</span>
+              <span>Notion</span>
+              <span>Slack</span>
+              <span>Stripe</span>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>98%</strong>
+                <span>Satisfaction</span>
+              </div>
+              <div>
+                <span>Support Available from 9:00 AM to 7:00 PM (Monday to Saturday)</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="shape-orb orb-one"></div>
+            <div class="shape-orb orb-two"></div>
+            <div class="dashboard-card main-card pulse-card">
+              <div class="card-top">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="graph-panel">
+                <div class="graph-bars">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="chart-circle"></div>
+                <div class="media-overlay">
+                  <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Team working together" />
+                </div>
+              </div>
+            </div>
+            <div class="dashboard-card side-card float-one">
+              <div class="mini-chart"></div>
+            </div>
+            <div class="dashboard-card side-card float-two">
+              <div class="mini-stats"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Our Services</span>
+            <h2>Everything your business needs to grow digitally</h2>
+          </div>
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <div class="service-icon">🌐</div>
+              <h3>Website Development</h3>
+              <p>High-performing websites crafted for speed, SEO, and conversions.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon">📱</div>
+              <h3>App Development</h3>
+              <p>Scalable mobile and web applications built for modern users.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon">🎨</div>
+              <h3>UI/UX Design</h3>
+              <p>Premium user interfaces that make every interaction effortless.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon">🪄</div>
+              <h3>Logo Design</h3>
+              <p>Distinctive branding that sets your business apart from the crowd.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon">📊</div>
+              <h3>CRM Development</h3>
+              <p>Automation-focused CRM systems that streamline your workflow.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-icon">🛠️</div>
+              <h3>Website Maintenance</h3>
+              <p>Reliable support and updates to keep your digital presence secure.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio section" id="portfolio">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Portfolio</span>
+            <h2>Selected work that delivers results</h2>
+          </div>
+          <div class="portfolio-grid">
+            <article class="portfolio-card reveal tall">
+              <div class="portfolio-preview preview-1"></div>
+              <div class="portfolio-info">
+                <span>Website</span>
+                <h3>Luxury Brand Landing Page</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-2"></div>
+              <div class="portfolio-info">
+                <span>App</span>
+                <h3>Fitness Tracking App</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-3"></div>
+              <div class="portfolio-info">
+                <span>CRM</span>
+                <h3>Sales Analytics Dashboard</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-4"></div>
+              <div class="portfolio-info">
+                <span>Branding</span>
+                <h3>Identity System Redesign</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-5"></div>
+              <div class="portfolio-info">
+                <span>Startup</span>
+                <h3>Growth Analytics Platform</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-6"></div>
+              <div class="portfolio-info">
+                <span>E-commerce</span>
+                <h3>Online Store UI Refresh</h3>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-preview preview-7"></div>
+              <div class="portfolio-info">
+                <span>Dashboard</span>
+                <h3>Admin Panel Optimization</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section" id="process">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Our Process</span>
+            <h2>From idea to launch with confidence</h2>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-step"><span>Discover</span></div>
+            <div class="timeline-step"><span>Plan</span></div>
+            <div class="timeline-step"><span>Design</span></div>
+            <div class="timeline-step"><span>Develop</span></div>
+            <div class="timeline-step"><span>Launch</span></div>
+            <div class="timeline-step"><span>Support</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pricing section" id="pricing">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Pricing</span>
+            <h2>Flexible packages for every stage</h2>
+          </div>
+          <div class="pricing-grid">
+            <article class="pricing-card reveal">
+              <h3>Basic</h3>
+              <p class="price">$99</p>
+              <ul>
+                <li>Landing Page</li>
+                <li>Basic Design</li>
+                <li>Mobile Responsive</li>
+              </ul>
+              <a class="btn btn-secondary" href="#contact">Get Quote</a>
+            </article>
+            <article class="pricing-card featured reveal">
+              <span class="badge">Most Popular</span>
+              <h3>Standard</h3>
+              <p class="price">$199</p>
+              <ul>
+                <li>Multi-page Website</li>
+                <li>Custom UI</li>
+                <li>SEO Ready</li>
+              </ul>
+              <a class="btn btn-primary" href="#contact">Get Quote</a>
+            </article>
+            <article class="pricing-card reveal">
+              <h3>Premium</h3>
+              <p class="price">$349</p>
+              <ul>
+                <li>Full Website</li>
+                <li>App + CRM</li>
+                <li>Premium Support</li>
+                <li>Advanced Animations</li>
+              </ul>
+              <a class="btn btn-secondary" href="#contact">Get Quote</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="blog section" id="blog">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Blog</span>
+            <h2>Insights for smarter digital growth</h2>
+          </div>
+          <div class="blog-grid">
+            <article class="blog-card reveal">
+              <span>Web Trends</span>
+              <h3>Top design trends shaping modern websites in 2026</h3>
+            </article>
+            <article class="blog-card reveal">
+              <span>Business Growth</span>
+              <h3>How CRM systems improve customer retention and revenue</h3>
+            </article>
+            <article class="blog-card reveal">
+              <span>Technology</span>
+              <h3>Why performance-first development boosts conversions</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="container about-grid">
+          <div class="reveal">
+            <span class="eyebrow">About</span>
+            <h2>We create digital products that scale with your business</h2>
+            <p>
+              Novastack Technology is a creative tech partner focused on helping
+              startups and enterprise teams build premium digital experiences.
+            </p>
+            <div class="about-points">
+              <div>
+                <h4>Mission</h4>
+                <p>Deliver intelligent, beautiful, and growth-driven solutions.</p>
+              </div>
+              <div>
+                <h4>Why Choose Us</h4>
+                <p>Fast delivery, transparent process, and future-ready technology.</p>
+              </div>
+            </div>
+          </div>
+          <div class="founder-card reveal">
+            <div class="founder-badge">V</div>
+            <h3>Vishal Saini</h3>
+            <p>Founder & CEO</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <span class="eyebrow">Contact</span>
+            <h2>Let’s build something extraordinary</h2>
+            <div class="contact-details">
+              <a href="tel:+919528437315">+91 9528437315</a>
+              <a href="mailto:vvishalsainin00@gmail.com">vvishalsainin00@gmail.com</a>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://wa.me/919528437315" target="_blank" rel="noopener noreferrer">WhatsApp Chat</a>
+              <a class="btn btn-secondary" href="https://www.instagram.com/novastack.technologies" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a class="btn btn-secondary" href="tel:+919528437315">Click to Call</a>
+            </div>
+          </div>
+          <form class="contact-form reveal">
+            <input type="text" placeholder="Your Name" />
+            <input type="email" placeholder="Your Email" />
+            <input type="text" placeholder="Project Type" />
+            <textarea placeholder="Tell us about your project"></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="map-section">
+        <div class="map-panel reveal">
+          <iframe
+            src="https://www.google.com/maps?q=India&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#home">
+            <span class="logo-mark">N</span>
+            <span>Novastack</span>
+          </a>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <a href="https://www.instagram.com/novastack.technologies" target="_blank">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">X / Twitter</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Novastack Technology</p>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/919528437315" target="_blank" aria-label="Contact on WhatsApp">
+      💬
+    </a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
